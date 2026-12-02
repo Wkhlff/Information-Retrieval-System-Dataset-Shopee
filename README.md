@@ -1,0 +1,1 @@
+Dataset: https://www.kaggle.com/datasets/alifiaganjaraharja/shopee-indonesian-e-commerce-mall-category
