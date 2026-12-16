@@ -55,7 +55,6 @@ pompa OR antena
 stop AND kontak AND NOT kabel
 (blender AND philips) OR miyako
 ```
-
 Dokumen hasil Boolean Retrieval tidak diberi peringkat berdasarkan tingkat relevansi. Hasil ditampilkan berdasarkan ID dokumen.
 
 ### 4. Vector Space Model (TF-IDF + Cosine Similarity)
